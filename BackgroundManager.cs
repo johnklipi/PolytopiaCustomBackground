@@ -335,7 +335,7 @@ public static class BackgroundManager
         ApplyLogo(screen, relayout: false);
     }
 
-    public static void OnStartScreenLayout(StartScreen_UI2 screen, ScreenBase_UI2.ScreenSize screenSize)
+    public static void OnStartScreenLayout(StartScreen_UI2 screen, ScreenSize screenSize)
     {
         if (logoReplaced)
             FitLogo(screen, screenSize.safeRect.Top - screen.startButton.GetTop());
